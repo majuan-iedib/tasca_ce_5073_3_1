@@ -39,9 +39,11 @@ Els quatre algorismes de classificació s'han entrenat sobre el 80% de les dades
 | Identificador | Algorisme | Hiperparàmetres principals | Fitxer serialitzat | Precisió en test |
 | :--- | :--- | :--- | :--- | :---: |
 | `lr` | Regressió Logística | `C=100.0, solver='lbfgs', max_iter=1000, random_state=1` | `models/lr_model.pck` | 98.51% |
-| `svm` | Support Vector Machine | `kernel='rbf', C=1.0, gamma=0.2, probability=True, random_state=1` | `models/svm_model.pck` | 98.51% |
-| `dt` | Arbre de Decisió | `criterion='gini', max_depth=4, random_state=1` | `models/dt_model.pck` | 97.01% |
-| `knn` | K-Nearest Neighbours | `n_neighbors=5, p=2, metric='minkowski'` | `models/knn_model.pck` | 98.51% |
+| `svm` | Support Vector Machine | `kernel='rbf', C=1.0, gamma=0.2, probability=True, random_state=1` | `models/svm_model.pck` | 100% |
+| `dt` | Arbre de Decisió | `criterion='gini', max_depth=4, random_state=1` | `models/dt_model.pck` | 100% |
+| `knn` | K-Nearest Neighbours | `n_neighbors=5, p=2, metric='minkowski'` | `models/knn_model.pck` | 100% |
+
+> ![Output de l'execució del train.py](assets/img/7_train.png "Output de l'execució del train.py")
 
 ---
 
